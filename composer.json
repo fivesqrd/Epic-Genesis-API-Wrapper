@@ -1,15 +1,17 @@
 {
     "name": "epic/genesis-api",
-    "minimum-stability": "dev",
+    "description": "XML client for the Genesis internal API",
     "autoload": {
         "psr-0": {
             "Genesis_": "src/"
         }
     },
     "require": {
-        "php": ">=5.4",
-        "zendframework/zendframework1": "^1.12"
+        "php": "^8.3",
+        "ext-simplexml": "*",
+        "shardj/zf1-future": "^1.28"
     },
-    "require-dev": {
+    "scripts": {
+        "test:php83": "@php tests/resources.php"
     }
 }

@@ -28,16 +28,9 @@ class Genesis_Resource_Event extends Genesis_Resource
         return (string) $this->_xml->Name;
     }
     
-    /**
-     * @param string $part
-     * @return <string, SimpleXMLElement>
-     */
-    public function getLink($part = null)
+    public function getLink($rel = 'self', $part = null)
     {
-        if ($part !== null) {
-            $this->_getLinkPart($this->_xml->Link, $part);
-        }
-        
+        // Event links identify the affected resource, not the event itself.
         return $this->_xml->Link;
     }
 }
